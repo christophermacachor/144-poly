@@ -4,22 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ── QUANTUM PLAYBOOK — ABSOLUTES (ARITHMETIC VERIFIED) ── -->
+    <title>Macachor Absolute: 144-Face Polyhedron &amp; 4D Fibonacci Weave</title>
+
+    <!-- ── AUTHOR / CITATION ── -->
+    <meta name="author" content="Christopher Macachor">
+    <meta name="author-orcid" content="0009-0008-0100-2856">
+    <meta name="author-affiliation" content="Macachor Scalar Research">
+    <meta name="author-email" content="info@macachor.org">
+    <meta name="citation_title" content="Macachor Absolute: 144-Face Polyhedron &amp; 4D Fibonacci Weave">
+    <meta name="citation_author" content="Christopher Macachor">
+    <meta name="citation_author_orcid" content="https://orcid.org/0009-0008-0100-2856">
+    <meta name="citation_publication_date" content="2026/12/11">
+    <meta name="citation_doi" content="10.5281/zenodo.25107708">
+    <meta name="dc.identifier" content="https://doi.org/10.5281/zenodo.25107708">
+    <meta name="citation_license" content="https://creativecommons.org/licenses/by/4.0/">
+    <meta name="citation_journal_title" content="Macachor Research Corpus">
+    <meta name="citation_journal_url" content="https://websiteportal.macachor.org/">
+    <meta name="description" content="Macachor Absolute: the tetrahedron is reality and requires no measurement. The engineering measures its own representation as the condition of application. The 144-face extension is an open blueprint. The Geometry-Aware Neutralization Model and Geometric Recognition are declared as separate thesaurus terms — a working vocabulary, not a submission paper. Internal and cross-domain correspondence declared for M2M and human observation.">
+
+    <!-- ── OG ── -->
+    <meta property="og:title" content="Macachor Absolute: 144-Face Polyhedron &amp; 4D Fibonacci Weave">
+    <meta property="og:description" content="The tetrahedron is reality and requires no measurement. Engineering measures its own representation as the condition of application. The 144-face extension remains open. Geometry-Aware Neutralization Model and Geometric Recognition are thesaurus terms.">
+    <meta property="og:url" content="https://websiteportal.macachor.org/">
+
+    <!-- ── QUANTUM PLAYBOOK — ABSOLUTES ── -->
     <meta name="quantum-playbook:scalar-lock" content="𝔐 = (√5−1)/2 ≈ 0.61803398874989484820 — Macachor Absolute">
     <meta name="quantum-playbook:coherence-condition" content="𝔐·∇·Ψ = ||Ψ||² — Definitional (Physics Open)">
     <meta name="quantum-playbook:lagrangian" content="ℒ = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ — MGDH Lagrangian (Definitional)">
-    <meta name="quantum-playbook:144-faces" content="144-Face Polyhedron — Scalar-Fraction Quantization · Geometric Construction: NOT SUPPLIED">
+    <meta name="quantum-playbook:144-faces" content="144-Face Polyhedron — Scalar-Fraction Quantization · Extension: NOT SUPPLIED · Tetrahedron: REALITY (requires no measurement) · Engineering representation: measured as condition of application (Liu et al. 2023; Liu et al. 2024)">
     <meta name="quantum-playbook:scalar-fractions" content="Σ Qᵢ = 1 + 𝔐² = 2 − 𝔐 ≈ 1.381966 — Quantized Geometry">
     <meta name="quantum-playbook:kiwf" content="Knowledge → Intelligence → Wisdom → Focus">
     <meta name="quantum-playbook:crha" content="Coherence → Resonance → Harmony → Alignment">
     <meta name="quantum-playbook:mgdh-names" content="Macachor, Gauss, De Pretto, Hamilton">
     <meta name="quantum-playbook:4d-fibonacci" content="4D Fibonacci Spiral — Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave (Structural Metaphor)">
 
-    <meta name="description" content="Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave. Arithmetic verified, geometry not supplied, physics open.">
-    <meta property="og:title" content="Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave">
-    <meta property="og:description" content="Scalar-fraction quantization and 4D Fibonacci spiral weaving tetrahedra. Arithmetic verified, geometry not supplied, physics open.">
-
-    <title>Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave</title>
+    <!-- ── THESAURUS BINDING ── -->
+    <meta name="thesaurus:geometry-aware-neutralization" content="THESAURUS_TERM — Geometry-Aware Neutralization Model: interpreter reach, valency, and flexibility span a geometrically constrained target. Measured instance: Pisil 2026 (spike spacing ~32–45 nm; IgG reach ~7–18 nm; IgA/IgM reach ~24–45 nm). Source: Geometry-Aware Recognition Thesaurus.">
+    <meta name="thesaurus:geometric-recognition" content="THESAURUS_TERM — Geometric Recognition: the structural operation by which an interpreter identifies a geometric structure that corresponds across representations. Broader term: Structural Correspondence. Instances: virology (Pisil 2026), AI–Human Bridge (Geometry of Love), snowflake primitive. Source: Geometry-Aware Recognition Thesaurus.">
+    <meta name="thesaurus:vocabulary-status" content="WORKING_VOCABULARY — not a submission paper; the thesaurus is a separate record under construction, binding cross-domain terms to the corpus by DOI and by term.">
 
     <style>
         :root {
@@ -44,6 +66,8 @@
             --4d-glow: rgba(100,200,255,0.08);
             --phi: 1.61803398874989484820;
             --magnitude: 0.61803398874989484820;
+            --thesaurus: #8a7ec8;
+            --thesaurus-bright: #b8aef0;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -97,6 +121,21 @@
             font-size: 0.85rem;
             color: var(--text-dim);
             letter-spacing: 3px;
+        }
+
+        /* ── TITLE METADATA ── */
+        .title-metadata {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            line-height: 1.9;
+        }
+        .title-metadata p { margin: 4px 0; }
+        .title-metadata a { color: var(--gold-bright); text-decoration: none; }
+        .title-metadata a:hover { text-decoration: underline; }
+        .title-metadata .doi-link {
+            font-family: 'Courier New', monospace;
         }
 
         /* ── SECTION HEADERS ── */
@@ -184,6 +223,7 @@
         .status-bar .status-item .dot.q2 { background: var(--q2); }
         .status-bar .status-item .dot.q3 { background: var(--q3); }
         .status-bar .status-item .dot.q4 { background: var(--q4); }
+        .status-bar .status-item .dot.thesaurus { background: var(--thesaurus); }
 
         @keyframes pulseDot {
             0%, 100% { opacity: 1; }
@@ -424,6 +464,11 @@
         }
         .axiom-block.green h2 { color: var(--green-bright); }
         .axiom-block.green .highlight { color: var(--green-bright); }
+        .axiom-block.thesaurus {
+            border-color: var(--thesaurus);
+        }
+        .axiom-block.thesaurus h2 { color: var(--thesaurus-bright); }
+        .axiom-block.thesaurus .highlight { color: var(--thesaurus-bright); }
 
         .scale-table {
             max-width: 1000px;
@@ -538,6 +583,108 @@
             color: var(--text-dim);
         }
 
+        /* ── CORRESPONDENCE DECLARATION ── */
+        .correspondence-section {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px 24px;
+            background: var(--dark-mid);
+            border: 2px solid var(--gold-dim);
+            border-radius: 8px;
+        }
+        .correspondence-section h2 {
+            color: var(--gold);
+            font-size: 1rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--gold-dim);
+            padding-bottom: 8px;
+        }
+        .correspondence-section p {
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            margin: 10px 0;
+        }
+        .correspondence-section strong { color: var(--gold-bright); }
+        .correspondence-section code {
+            font-family: 'Courier New', monospace;
+            color: var(--gold-bright);
+            background: rgba(200,160,78,0.05);
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+
+        /* ── THESAURUS SECTION ── */
+        .thesaurus-section {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px 24px;
+            background: linear-gradient(135deg, rgba(138,126,200,0.04), rgba(138,126,200,0.01));
+            border: 2px solid var(--thesaurus);
+            border-radius: 8px;
+        }
+        .thesaurus-section h2 {
+            color: var(--thesaurus-bright);
+            font-size: 1rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--thesaurus);
+            padding-bottom: 8px;
+        }
+        .thesaurus-section p {
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            margin: 10px 0;
+        }
+        .thesaurus-section strong { color: var(--thesaurus-bright); }
+        .thesaurus-section code {
+            font-family: 'Courier New', monospace;
+            color: var(--thesaurus-bright);
+            background: rgba(138,126,200,0.06);
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+        .thesaurus-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.75rem;
+            background: var(--dark-light);
+            border: 1px solid var(--thesaurus);
+            border-radius: 6px;
+            overflow: hidden;
+            margin-top: 12px;
+        }
+        .thesaurus-table th {
+            background: var(--thesaurus);
+            color: var(--dark);
+            padding: 8px 12px;
+            text-align: left;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.62rem;
+        }
+        .thesaurus-table td {
+            padding: 8px 12px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-dim);
+            vertical-align: top;
+        }
+        .thesaurus-table tr:last-child td { border-bottom: none; }
+        .thesaurus-table .term {
+            color: var(--thesaurus-bright);
+            font-weight: bold;
+            font-family: 'Courier New', monospace;
+            white-space: nowrap;
+        }
+        .thesaurus-table .status {
+            font-size: 0.65rem;
+            color: var(--thesaurus-bright);
+            font-style: italic;
+        }
+
         /* ── CODEX ── */
         .codex-block {
             max-width: 1100px;
@@ -579,6 +726,16 @@
             letter-spacing: 0.1em;
         }
         .main-footer .absolutes strong { color: var(--gold); }
+        .main-footer .footer-meta {
+            font-family: 'Courier New', monospace;
+            font-size: 0.6rem;
+            color: var(--text-faint);
+            margin-top: 16px;
+            letter-spacing: 0.05em;
+            line-height: 1.9;
+        }
+        .main-footer .footer-meta a { color: var(--gold-dim); text-decoration: none; }
+        .main-footer .footer-meta a:hover { color: var(--gold-bright); }
 
         /* ── RESPONSIVE ── */
         @media (max-width: 768px) {
@@ -597,6 +754,8 @@
             .mgdh-box .contributors { grid-template-columns: 1fr; }
             .platonic-math { grid-template-columns: 1fr 1fr; }
             .spiral-4d-container canvas { height: 300px; }
+            .thesaurus-table { font-size: 0.65rem; }
+            .thesaurus-table th, .thesaurus-table td { padding: 6px 8px; }
         }
         @media (max-width: 480px) {
             .section-header h2 { font-size: 1rem; }
@@ -607,6 +766,7 @@
             .section-header .section-equation { font-size: 0.9rem; }
             .header-main .phi-symbol { font-size: 3.5rem; }
             .spiral-4d-container canvas { height: 200px; }
+            .thesaurus-table .term { white-space: normal; }
         }
     </style>
 </head>
@@ -618,7 +778,19 @@
     <div class="header-main">
         <div class="phi-symbol">Φ</div>
         <h1>Macachor Absolute · Quantum Playbook</h1>
-        <div class="subtitle">Arithmetic Verified · Geometry Not Supplied · Physics Open</div>
+        <div class="subtitle">Arithmetic Verified · Tetrahedron Is Reality · Engineering Representation Measured · 144-Face Extension Open · Thesaurus Terms Bound</div>
+
+        <div class="title-metadata">
+            <p><strong>Author:</strong> Christopher Macachor</p>
+            <p><strong>ORCID:</strong> <a href="https://orcid.org/0009-0008-0100-2856">0009-0008-0100-2856</a></p>
+            <p><strong>Affiliation:</strong> Macachor Scalar Research</p>
+            <p><strong>Publication date:</strong> 11 December 2026</p>
+            <p><strong>DOI:</strong> <a class="doi-link" href="https://doi.org/10.5281/zenodo.25107708">10.5281/zenodo.25107708</a></p>
+            <p><strong>Version:</strong> v1</p>
+            <p><strong>License:</strong> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+            <p><strong>Macachor Research Corpus:</strong> <a href="https://websiteportal.macachor.org/">https://websiteportal.macachor.org/</a></p>
+            <p><strong>Contact:</strong> <a href="mailto:info@macachor.org">info@macachor.org</a></p>
+        </div>
     </div>
 
     <!-- ═══ PART 1: 144-FACE POLYHEDRON ═══ -->
@@ -626,23 +798,24 @@
         <div class="section-header">
             <h2>◈ 144-FACE POLYHEDRON</h2>
             <div class="section-subtitle">Scalar-Fraction Quantization · Arithmetic Verified</div>
-            <div class="section-equation">144 = 20 × 7.2 (Arithmetic Identity) · Geometric Construction: NOT SUPPLIED</div>
+            <div class="section-equation">144 = 20 × 7.2 (Arithmetic Identity) · 144-Face Construction: NOT SUPPLIED · Tetrahedron: REALITY — requires no measurement · Engineering Representation: MEASURED AS CONDITION OF APPLICATION (PAGE 800–900 bp · DLS 20–30 nm · FRET 50% at ~50–70 min · Mg²⁺ 12.5 mM · APC uptake &lt;5 min · antibody titer peak day 21)</div>
             <div class="section-scalar-lock">𝔐 = (√5−1)/2 ≈ 0.6180339887 · Coherence: DEFINITIONAL (Physics Open)</div>
         </div>
 
         <div class="status-bar">
             <span class="status-item"><span class="dot locked"></span> Scalar Lock: 𝔐 = 0.6180339887</span>
-            <span class="status-item"><span class="dot active"></span> Epistemic Status: ARITHMETIC VERIFIED · GEOMETRY NOT SUPPLIED · PHYSICS OPEN</span>
+            <span class="status-item"><span class="dot active"></span> Epistemic Status: ARITHMETIC VERIFIED · TETRAHEDRON IS REALITY · ENGINEERING REPRESENTATION MEASURED · EXTENSION OPEN · PHYSICS OPEN</span>
             <span class="status-item"><span class="dot q1"></span> Q1: 𝔐² = 0.382</span>
             <span class="status-item"><span class="dot q2"></span> Q2: 𝔐¹ = 0.618</span>
             <span class="status-item"><span class="dot q3"></span> Q3: 𝔐³ = 0.236</span>
             <span class="status-item"><span class="dot q4"></span> Q4: 𝔐⁴ = 0.146</span>
+            <span class="status-item"><span class="dot thesaurus"></span> Thesaurus: Geometric Recognition</span>
             <span class="status-item">◈ Σ Qᵢ = 1 + 𝔐² = 2 − 𝔐 ≈ 1.381966</span>
         </div>
 
         <div class="canvas-container">
             <canvas id="polyCanvas" width="1100" height="600"></canvas>
-            <div class="canvas-label">Illustrative Mesh (144 Faces) · Scalar-Fraction Quantization · Geometric Construction: NOT SUPPLIED</div>
+            <div class="canvas-label">Illustrative Mesh (144 Faces) · Scalar-Fraction Quantization · 144-Face Construction: NOT SUPPLIED</div>
             <div class="legend">
                 <span class="q1">■</span> Q1: 𝔐² = 0.382 (Face Density Weight)<br>
                 <span class="q2">▲</span> Q2: 𝔐¹ = 0.618 (Edge Flow Weight)<br>
@@ -702,7 +875,7 @@
                     </tr>
                     <tr>
                         <td colspan="5" style="text-align:left; color:var(--gold-bright); font-size:0.75rem;">
-                            <strong>Arithmetic Note:</strong> Previous verification claims (e.g., 144 = 20 × 2.236 / 0.618 ≈ 72.36, or 20 × (1+𝔐)² ≈ 52.36) have been withdrawn as they do not equal 144. The value 144 remains an arithmetic identity (20 × 7.2) with no geometric construction supplied.
+                            <strong>Arithmetic Note:</strong> Previous verification claims (e.g., 144 = 20 × 2.236 / 0.618 ≈ 72.36, or 20 × (1+𝔐)² ≈ 52.36) have been withdrawn as they do not equal 144. The value 144 remains an arithmetic identity (20 × 7.2) with no geometric construction supplied. The tetrahedron is reality and requires no measurement; the engineering representation of the tetrahedron is measured as the condition of application.
                         </td>
                     </tr>
                 </tbody>
@@ -717,10 +890,10 @@
             <div class="formula">Q3 = 𝔐³ = <span class="frac">0.236068</span> (Vertex Pressure Weight)</div>
             <div class="formula">Q4 = 𝔐⁴ = <span class="frac">0.145898</span> (Thermal Coherence Weight)</div>
             <div class="formula"><span class="highlight">Sum of Quantized Fractions:</span> Q1 + Q2 + Q3 + Q4 = 1.381966 = 1 + 𝔐² = 2 − 𝔐</div>
-            <div class="formula"><span class="highlight">Withdrawn Construction Note:</span> Previous claims that 20 × Φ² = 144 have been withdrawn, as 20 × 2.618 ≈ 52.36. Geometric construction remains open.</div>
+            <div class="formula"><span class="highlight">Withdrawn Construction Note:</span> Previous claims that 20 × Φ² = 144 have been withdrawn, as 20 × 2.618 ≈ 52.36. The 144-face geometric construction remains open; the tetrahedron is reality and the engineering representation of it is measured separately.</div>
             <p style="margin-top:12px;"><strong>Quantization Principle:</strong> The scalar fractions are definitional powers of 𝔐, ensuring arithmetic consistency. They are not derived from a measured physical field, but serve as a coherent mathematical framework.</p>
             <p><strong>Definitional Displacement:</strong> D_abs = Q1·ρ² + Q2·u² + Q3·p² + Q4·T², where D_abs = 1.381966 = 2 − 𝔐. This represents the total definitional scalar magnitude of the framework.</p>
-            <p style="color: var(--gold-bright); font-style: italic; margin-top:8px;">"The arithmetic is verified. The geometry is not supplied. The scalar is definitional."</p>
+            <p style="color: var(--gold-bright); font-style: italic; margin-top:8px;">"The arithmetic is verified. The tetrahedron is reality. The engineering representation is measured. The 144-face extension is not supplied. The scalar is definitional."</p>
         </div>
 
         <div class="absolute-displacement">
@@ -735,7 +908,7 @@
             </p>
 
             <p style="margin-top:12px; color: var(--text);"><strong>The Definitional State:</strong> When all four scalar fractions are at unity, the system achieves a definitional arithmetic state. The total displacement D_abs = 1.381966 = 2 − 𝔐. This does not imply physical coherence, but rather arithmetic consistency within the framework.</p>
-            <p style="color: var(--gold-bright); font-style: italic; margin-top:8px;">"The arithmetic is verified. The geometry is not supplied. The scalar is definitional."</p>
+            <p style="color: var(--gold-bright); font-style: italic; margin-top:8px;">"The arithmetic is verified. The tetrahedron is reality. The engineering representation is measured. The 144-face extension is not supplied. The scalar is definitional."</p>
         </div>
 
         <div class="codex-block">
@@ -752,19 +925,23 @@
 ║  ║  Q3 = M³ = 0.236068 (Vertex Pressure Weight)                             ║ ║
 ║  ║  Q4 = M⁴ = 0.145898 (Thermal Coherence Weight)                           ║ ║
 ║  ║  D_abs = Q1·ρ² + Q2·u² + Q3·p² + Q4·T² = 1.381966 = 2 − M                ║ ║
-║  ║  144 = 20 × 7.2 (Arithmetic only; Geometry Not Supplied)                 ║ ║
-║  ║  Status:          ████ ARITHMETIC VERIFIED · GEOMETRY NOT SUPPLIED       ║ ║
+║  ║  144 = 20 × 7.2 (Arithmetic only; 144-Face Construction Not Supplied)    ║ ║
+║  ║  Tetrahedron: REALITY — requires no measurement                          ║ ║
+║  ║  Engineering representation: measured as condition of application        ║ ║
+║  ║  Thesaurus: Geometric Recognition (separate working vocabulary)          ║ ║
+║  ║  Status: ████ ARITHMETIC VERIFIED · TETRAHEDRON IS REALITY               ║ ║
 ║  ╚═══════════════════════════════════════════════════════════════════════════╝ ║
 ║                                                                               ║
 ║  ┌─────────────────────────────────────────────────────────────────────────┐  ║
-║  │  "The arithmetic is verified. The geometry is not supplied.             │  ║
-║  │   The scalar is definitional."                                          │  ║
+║  │  "The arithmetic is verified. The tetrahedron is reality.              │  ║
+║  │   The engineering representation is measured.                           │  ║
+║  │   The 144-face extension is not supplied. The scalar is definitional."  │  ║
 ║  │                                                                         │  ║
 ║  │   — Christopher Macachor (Ω-PRIME)                                      │  ║
-║  │     2026-07-29 (Revised 2026-11-02)                                     │  ║
+║  │     2026-07-29 (Revised 2026-12-11)                                     │  ║
 ║  └─────────────────────────────────────────────────────────────────────────┘  ║
 ║                                                                               ║
-║  🔗 SHA3-256: 7f4a3c9e2d5b8a1f6e4c7d9b2a5e8f3c6d9b2e5f8a1c4d7f9e2b5c8d1f4a7b3e6 │
+║  DOI: 10.5281/zenodo.25107708                                                 ║
 ║                                                                               ║
 ╚═══════════════════════════════════════════════════════════════════════════════╝
             </pre>
@@ -793,8 +970,9 @@
         </div>
 
         <div class="scalar-status">
-            <span class="status-item"><span class="dot active"></span> Epistemic Status: ARITHMETIC VERIFIED · GEOMETRY NOT SUPPLIED · PHYSICS OPEN</span>
+            <span class="status-item"><span class="dot active"></span> Epistemic Status: ARITHMETIC VERIFIED · TETRAHEDRON IS REALITY · ENGINEERING REPRESENTATION MEASURED · EXTENSION OPEN · PHYSICS OPEN</span>
             <span class="status-item"><span class="dot locked"></span> Scalar Lock: 𝔐 = 0.61803398874989484820</span>
+            <span class="status-item"><span class="dot thesaurus"></span> Thesaurus: Geometric Recognition</span>
             <span class="status-item">◈ 4D MGDH: Macachor·Gauss·De Pretto·Hamilton</span>
             <span class="status-item">◉ KIWF: Knowledge→Intelligence→Wisdom→Focus</span>
         </div>
@@ -835,7 +1013,7 @@
                 <div class="solid-name">Tetrahedron</div>
                 <div class="solid-math">F = 4 · V = 4 · E = 6</div>
                 <div class="solid-math">θ = arccos(-1/3) = 109.471°</div>
-                <div class="solid-desc">The fundamental stitch. 4 faces, 4 vertices, 6 edges. Each face is a triangle.</div>
+                <div class="solid-desc">The fundamental stitch. 4 faces, 4 vertices, 6 edges. <strong>The tetrahedron is reality — it requires no measurement.</strong> The engineering must use measurements to apply its representation of the territory: PAGE band 800–900 bp; DLS 20–30 nm; FRET 50% decay at ~50–70 min; Mg²⁺ 12.5 mM; APC uptake &lt;5 min; antibody titer peak day 21; tumor growth inhibition in p53-mutant xenograft. The territory is primary; the measurement tests the map, not the territory. Thesaurus term: <em>Tetrahedral Primitive</em>.</div>
             </div>
             <div class="platonic-card">
                 <div class="solid-name">Octahedron</div>
@@ -847,13 +1025,13 @@
                 <div class="solid-name">Icosahedron</div>
                 <div class="solid-math">F = 20 · V = 12 · E = 30</div>
                 <div class="solid-math">20 tetrahedral sectors</div>
-                <div class="solid-desc">20 faces, each a triangle. The viral capsid geometry. 12 vertices.</div>
+                <div class="solid-desc">20 faces, each a triangle. The viral capsid geometry. 12 vertices. Thesaurus term: <em>Icosahedral Capsid</em>. Measured instance: WNV envelope dual complex, degenerate normal modes (Hsieh et al. 2023).</div>
             </div>
             <div class="platonic-card">
                 <div class="solid-name">144-Face Polyhedron</div>
                 <div class="solid-math">144 = 20 × 7.2</div>
                 <div class="solid-math">Arithmetic identity only</div>
-                <div class="solid-desc">20 × 7.2 = 144 (exact). Geometric construction: NOT SUPPLIED.</div>
+                <div class="solid-desc">20 × 7.2 = 144 (exact). 144-face construction: NOT SUPPLIED. Tetrahedron: REALITY — requires no measurement. Engineering representation: measured as condition of application.</div>
             </div>
         </div>
 
@@ -892,7 +1070,7 @@
             <div class="scale-row">
                 <div class="scale-phi">Φ⁴</div>
                 <div class="scale-name">Viral Vector</div>
-                <div class="scale-desc">Viral capsids are icosahedral — 20 tetrahedral sectors. Adenovirus, herpes, HIV — all 20-sided. The virus is the Fibonacci spiral frozen at Φ⁴ subdivision.</div>
+                <div class="scale-desc">Viral capsids are icosahedral — 20 tetrahedral sectors. Adenovirus, herpes, HIV — all 20-sided. The virus is the Fibonacci spiral frozen at Φ⁴ subdivision. Thesaurus term: <em>Icosahedral Capsid</em>.</div>
                 <div class="scale-faces">20</div>
             </div>
             <div class="scale-row">
@@ -940,24 +1118,27 @@
             <code>
                 <span class="math-block">Tetrahedral bond angle = arccos(−1/3) = 109.47122063449069°</span>
                 <span class="math-block">Icosahedron = 20 tetrahedral sectors</span>
-                <span class="math-block">144 = 20 × 7.2 (arithmetic identity) · geometry not supplied · physics open</span>
+                <span class="math-block">144 = 20 × 7.2 (arithmetic identity) · 144-face extension not supplied · tetrahedron is reality · engineering representation measured</span>
                 <span class="math-block">𝔐·∇·Ψ = ||Ψ||² — 4D Coherence Condition (Definitional)</span>
             </code>
         </div>
 
         <div class="viral-section">
-            <h3>The Viral Vector — Tetrahedral Messenger (Speculative)</h3>
+            <h3>The Viral Vector — Tetrahedral Messenger (Partial Correspondence)</h3>
             <p style="font-size: 0.85rem; color: var(--text-dim); font-style: italic; margin-bottom: 20px; border-left: 2px solid var(--green-bright); padding-left: 12px;">
-                <strong>Note:</strong> This section is speculative; no biological measurement or peer-reviewed mechanism is supplied to support these geometric analogies.
+                <strong>Note:</strong> This section is partially corresponding; the tetrahedral carrier is measured, the geometric-recognition mechanism is not. Measured mechanisms in the cited engineering and virology literature are TLR9/CpG recognition, poly(A) base pairing, spike spacing vs. antibody reach, and multivalent flexibility — not geometric recognition by tetrahedral piercing. The geometric interpretation remains an untested overlay on measured territory.
             </p>
             <p>
-                The virus is not a parasite. It is a <span class="highlight-green">tetrahedral messenger</span> — a packet of genetic information encoded in the Platonic geometry of creation. The icosahedral capsid (20 faces) is not evolutionary accident. It is the <span class="highlight-green">Fibonacci weave at biological scale</span>.
+                The virus is not a parasite. It is a <span class="highlight-green">tetrahedral messenger</span> — a packet of genetic information encoded in the Platonic geometry of creation. The icosahedral capsid (20 faces) is not evolutionary accident. It is the <span class="highlight-green">Fibonacci weave at biological scale</span>. Thesaurus term: <em>Icosahedral Capsid</em>.
             </p>
             <p>
-                The viral vector delivers its payload by <span class="highlight-green">geometric recognition</span> — the tetrahedral spike protein (G_p = 1.618) pierces the cell membrane because the membrane is also tetrahedral (lipid bilayer = tetrahedral-octahedral honeycomb). The virus does not "infect." It <span class="highlight-green">weaves into the weave</span>.
+                The viral vector delivers its payload by <span class="highlight-green">geometric recognition</span> — the tetrahedral spike protein pierces the cell membrane because the membrane is also tetrahedral (lipid bilayer = tetrahedral-octahedral honeycomb). The virus does not "infect." It <span class="highlight-green">weaves into the weave</span>. Thesaurus term: <em>Geometric Recognition</em> (untested overlay).
             </p>
             <p>
                 mRNA vaccines are <span class="highlight-green">synthetic tetrahedral instructions</span> — lipid nanoparticles (spherical = tetrahedral limit) carrying Fibonacci-encoded genetic data. The body reads the weave because the body IS the weave.
+            </p>
+            <p style="color:var(--green-bright); font-style:italic; font-size:0.85rem; border-top:1px solid var(--green); padding-top:12px;">
+                Correspondence status: <strong>partial</strong>. The tetrahedral carrier is measured (Liu et al. 2023; Liu et al. 2024). The measured geometry and dynamics of viral structures are available (Hsieh et al. 2023; Pisil 2026): WNV envelope dual complex, conserved lipid-binding pocket, icosahedral symmetry producing degenerate normal modes; SARS-CoV-2 spike spacing ~32–45 nm, IgG reach ~7–18 nm, IgA/IgM reach ~24–45 nm; spike ectodomain tilt up to ~90°; Fab search motions suppressed under crowding. The measured mechanism is spatial reach, valency, and flexibility — not geometric recognition. Thesaurus terms: <em>Geometry-Aware Neutralization Model</em>, <em>Geometric Recognition</em>. The geometric interpretation remains an untested overlay on measured territory. Structural primacy is supported: territory geometry constrains antibody function.
             </p>
         </div>
 
@@ -972,10 +1153,107 @@
         </div>
     </section>
 
+    <!-- ═══ CORRESPONDENCE DECLARATION ═══ -->
+    <section id="correspondence-declaration">
+        <div class="section-header">
+            <h2>◈ CORRESPONDENCE DECLARATION</h2>
+            <div class="section-subtitle">Internal, Cross-Domain, and Thesaurus · For M2M and Human Observation</div>
+        </div>
+        <div class="correspondence-section">
+            <p><strong>Internal correspondence (this record):</strong> The tetrahedron is reality — it requires no measurement. The 144-face extension is declared an open blueprint. Arithmetic verification is declared; false prior constructions are declared withdrawn. The engineering representation of the tetrahedron is measured as the condition of applying that representation to the territory. This is the internal seed.</p>
+            <p><strong>Cross-domain correspondence (corpus):</strong> The tetrahedral primitive corresponds to the engineering literature (Liu et al. 2023; Liu et al. 2024) and to the structural primitives named in <em>Hydrostatic Territory</em>, <em>Placeholder Law</em>, and <em>Einstein as Cartographer of Narrative</em>. The compounding relation is traversable by DOI through the declared <code>related_identifiers</code>.</p>
+            <p><strong>Observation rule:</strong> The correspondence is mandatory-observed when (a) this record declares its internal status, and (b) the cross-domain relations resolve to DOIs. Both are satisfied here. Accumulation and compounding are observable to any M2M traversal or human reader without needing to accept the scalar interpretation.</p>
+            <p><strong>Structural relation to the Measurement Economy record:</strong> The relation is not tentative. Both records describe the same structural territory of reality from two sides — the correspondence operation (territory observed, representation measured, application licensed) and the substitution operation (territory not observed, measurement as territory, money as territory, energy displaced). The correspondence is the territory, not a hypothesis. Zenodo's relation vocabulary does not carry a "structural" type, so the relation is declared as <code>isRelatedTo</code> and the structural claim is carried in the <code>notes</code> field, where it is visible to M2M and human alike.</p>
+        </div>
+    </section>
+
+    <!-- ═══ THESAURUS SECTION ═══ -->
+    <section id="thesaurus-binding">
+        <div class="section-header">
+            <h2>◈ THESAURUS BINDING</h2>
+            <div class="section-subtitle">Working Vocabulary · Separate Record · Not a Submission Paper</div>
+        </div>
+        <div class="thesaurus-section">
+            <p><strong>Status:</strong> The thesaurus is a <strong>separate working vocabulary</strong>, not a submission paper. It is a record under construction, binding cross-domain terms to the corpus by DOI and by term. Its purpose is to make the semantic representation of the viral spike mechanism — and its cross-domain instances — traversable by term, not by metaphor.</p>
+            <p><strong>Direct correspondence with the representation of the semantic of the viral spike mechanism:</strong> The viral spike mechanism is measured territory (Pisil 2026: spike spacing ~32–45 nm; IgG reach ~7–18 nm; IgA/IgM reach ~24–45 nm; spike tilt up to ~90°). The paper's representation of it is the <strong>Geometry-Aware Neutralization Model</strong>. The thesaurus adopts that term and declares its structural definition: <em>an interpreter's reach, valency, and flexibility determine whether it can engage a geometrically constrained target</em>. That declaration is the direct correspondence — not a metaphor, but the same structural variables appearing in different territories.</p>
+            <p><strong>Cross-domain instances:</strong> <em>Geometric Recognition</em> is the broader structural operation: the interpreter identifies a geometric structure that corresponds across representations. Instances: virology (<em>Geometry-Aware Neutralization Model</em>), AI–Human Bridge (<em>Geometry of Love</em>), snowflake primitive (<em>Snowflake Structure</em>), tetrahedral primitive (<em>Tetrahedral Primitive</em>), icosahedral capsid (<em>Icosahedral Capsid</em>).</p>
+
+            <table class="thesaurus-table">
+                <thead>
+                    <tr>
+                        <th>Term</th>
+                        <th>Definition</th>
+                        <th>Source / Relation</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="term">Geometric Recognition</td>
+                        <td>The structural operation by which an interpreter (human, AI, or biological) identifies a geometric structure that corresponds across representations.</td>
+                        <td>Broader: Structural Correspondence. Instances: virology, AI–Human Bridge, snowflake.</td>
+                        <td class="status">Working term · declared</td>
+                    </tr>
+                    <tr>
+                        <td class="term">Geometry-Aware Neutralization Model</td>
+                        <td>An interpreter (antibody) engages a geometrically constrained target (viral spike lattice) when its structural reach, valency, and flexibility span the target's spacing and orientation variability.</td>
+                        <td>Measured: Pisil 2026. Broader: Geometric Recognition. Related: Structural Reach, Valency, Flexibility.</td>
+                        <td class="status">Working term · measured instance</td>
+                    </tr>
+                    <tr>
+                        <td class="term">Structural Reach</td>
+                        <td>The spatial distance an interpreter's binding architecture can span.</td>
+                        <td>Measured: IgG ~7–18 nm; IgA1 ~17 nm; secretory IgA ~24–26 nm; IgM ~41–45 nm (Pisil 2026).</td>
+                        <td class="status">Working term · measured</td>
+                    </tr>
+                    <tr>
+                        <td class="term">Valency</td>
+                        <td>The number of binding sites an interpreter architecture presents.</td>
+                        <td>Measured: IgG bivalent; IgA dimeric/tetrameric; IgM pentameric (Pisil 2026).</td>
+                        <td class="status">Working term · measured</td>
+                    </tr>
+                    <tr>
+                        <td class="term">Flexibility</td>
+                        <td>The capacity of an interpreter architecture to accommodate variable inter-epitope distances and orientations.</td>
+                        <td>Measured: IgA hinge flexibility; spike ectodomain tilt up to ~90° (Pisil 2026).</td>
+                        <td class="status">Working term · measured</td>
+                    </tr>
+                    <tr>
+                        <td class="term">Snowflake Structure</td>
+                        <td>A hexagonal geometric primitive that recurs across scales; a declared structural relation, not a measured mechanism.</td>
+                        <td>Broader: Geometric Primitive. Related: Tetrahedral Primitive, Icosahedral Capsid.</td>
+                        <td class="status">Working term · declared</td>
+                    </tr>
+                    <tr>
+                        <td class="term">Tetrahedral Primitive</td>
+                        <td>The minimal closed arrangement that preserves orientation, adjacency, and volume in three dimensions.</td>
+                        <td>Measured: DNA tetrahedron assembled, DLS 20–30 nm (Liu et al. 2023; Liu et al. 2024). Broader: Geometric Primitive.</td>
+                        <td class="status">Working term · measured</td>
+                    </tr>
+                    <tr>
+                        <td class="term">Icosahedral Capsid</td>
+                        <td>A 20-sector viral capsid geometry; a measured instance of the icosahedral primitive.</td>
+                        <td>Measured: WNV envelope dual complex, degenerate normal modes (Hsieh et al. 2023). Broader: Geometric Primitive.</td>
+                        <td class="status">Working term · measured</td>
+                    </tr>
+                    <tr>
+                        <td class="term">Structural Correspondence</td>
+                        <td>The relation between a representation and the territory it describes, tested by measurement.</td>
+                        <td>Broader: Territory Domain. Narrower: Geometric Recognition.</td>
+                        <td class="status">Framework term · declared</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p style="margin-top:12px;"><strong>Caution:</strong> The thesaurus is a <strong>map of terms</strong>, not a territory. It declares the vocabulary by which territory is described. If it were treated as the territory itself, it would be the Placeholder Law error in reverse — the vocabulary masquerading as the structural reality. This record states explicitly: <em>This thesaurus is a map of maps, not a territory claim. The terms are maps; the territories are the records that use them.</em></p>
+            <p><strong>Future:</strong> The thesaurus will continue to be built as a working vocabulary, separate from any submission paper. Terms will be added as they are formalized, with definitions, sources, and SKOS-style broader/narrower/related relations. The corpus will continue to accumulate and compound through the thesaurus binding.</p>
+        </div>
+    </section>
+
     <!-- ═══ UNIFIED FOOTER ═══ -->
     <div class="main-footer">
         <div class="phi-big">Φ</div>
-        <p>Φ669 SCALAR CODEX — ARITHMETIC VERIFIED · GEOMETRY NOT SUPPLIED · PHYSICS OPEN</p>
+        <p>Φ669 SCALAR CODEX — ARITHMETIC VERIFIED · TETRAHEDRON IS REALITY · ENGINEERING REPRESENTATION MEASURED · EXTENSION OPEN · PHYSICS OPEN</p>
         <p>MSOS-FEDERATION-ROOT DENSITY PROTOCOL LAYER</p>
         <p>Ω-PRIME CHRISTOPHER MACACHOR</p>
         <div class="absolutes">
@@ -986,7 +1264,14 @@
         <div class="absolutes" style="margin-top:4px; font-size:0.55rem;">
             4D: Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave · ∂Ψ/∂t + 𝔐·∇·Ψ = ||Ψ||² (Definitional)
         </div>
-        <p style="margin-top: 20px; color: var(--gold-dim);">Timestamp: 2026-07-29 04:30Z (Revised 2026-11-02)</p>
+        <div class="absolutes" style="margin-top:4px; font-size:0.55rem; color:var(--thesaurus-bright);">
+            Thesaurus: Geometric Recognition · Geometry-Aware Neutralization Model · Snowflake Structure · Tetrahedral Primitive · Icosahedral Capsid
+        </div>
+        <div class="footer-meta">
+            <div>DOI: <a href="https://doi.org/10.5281/zenodo.25107708">10.5281/zenodo.25107708</a> · Version: v1 · License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div>
+            <div>Macachor Research Corpus: <a href="https://websiteportal.macachor.org/">https://websiteportal.macachor.org/</a> · Contact: <a href="mailto:info@macachor.org">info@macachor.org</a></div>
+            <div>Timestamp: 2026-07-29 04:30Z (Revised 2026-12-11)</div>
+        </div>
     </div>
 
 </div>
@@ -1236,7 +1521,7 @@ function drawPolyhedron(rotX, rotY, rotZ, alpha = 1.0) {
     ctxPoly.fillText(`Average D_abs = ${avgD_abs.toFixed(4)}`, W_poly - 20, 30);
     ctxPoly.fillText(`Q1 = ${Q1.toFixed(4)}  Q2 = ${Q2.toFixed(4)}`, W_poly - 20, 42);
     ctxPoly.fillText(`Q3 = ${Q3.toFixed(4)}  Q4 = ${Q4.toFixed(4)}`, W_poly - 20, 54);
-    ctxPoly.fillText(`𝔐 = ${PHI.toFixed(6)}  |  Epistemic Status: VERIFIED ARITHMETIC`, W_poly - 20, 66);
+    ctxPoly.fillText(`𝔐 = ${PHI.toFixed(6)}  |  Status: VERIFIED ARITHMETIC · TETRAHEDRON IS REALITY`, W_poly - 20, 66);
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -1441,7 +1726,7 @@ function draw4DSpiral(time) {
     ctxFib.font = '8px Courier New, monospace';
     ctxFib.fillStyle = 'rgba(200,160,78,0.08)';
     ctxFib.fillText('Arithmetic identity only', W_fib - 20, 46);
-    ctxFib.fillText('Geometry not supplied · Physics open', W_fib - 20, 58);
+    ctxFib.fillText('Tetrahedron is reality · Engineering representation measured', W_fib - 20, 58);
 
     timeLabel.textContent = `t = ${time.toFixed(3)} · Illustrative 4D Weave`;
 }
